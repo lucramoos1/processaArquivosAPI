@@ -23,10 +23,12 @@ builder.Services.AddCsvProcessor();
 
 var app = builder.Build();
 
+app.UseSwagger();
+app.UseSwaggerUI();
+
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    // configurações exclusivas de desenvolvimento podem vir aqui
 }
 
 app.UseCors("FrontendPolicy");
