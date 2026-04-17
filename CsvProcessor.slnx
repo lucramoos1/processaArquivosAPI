@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CsvProcessor.Api/CsvProcessor.Api.csproj" />
+  <Project Path="CsvProcessor.Application/CsvProcessor.Application.csproj" />
+  <Project Path="CsvProcessor.Domain/CsvProcessor.Domain.csproj" />
+  <Project Path="CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj" />
+</Solution>
